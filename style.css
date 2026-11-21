@@ -58,10 +58,15 @@ button:hover{
     font-size: 9px;
     color:#91a8c5;
 }
+nav{
+    display: flex;
+    gap: 20px;
+}
 nav a{
     text-decoration: none;
-    colour: aliceblue;
-    font-size: 13px;
+    color: aliceblue;
+    font-size: 20px;
+    
 }
 nav a:hover{
     color: #54a5ff;
@@ -85,4 +90,16 @@ nav a:hover{
     font-family: monospace;
     margin-left: 10px;
     color: #54a5ff;
+}
+#Dispatch-open{
+   background: #287ee8;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+}
+#Dispatch-open:hover{
+    background: #1765c3;
 }
